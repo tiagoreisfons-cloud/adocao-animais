@@ -29,12 +29,3 @@ Abrir http://127.0.0.1:8000.
 O ficheiro da base de dados (`database.sqlite`) e o `.env` não estão no repositório:
 criam-se com os comandos acima.
 
-## Declaração de uso de IA
-
-Foi usada IA generativa (Claude) neste trabalho:
-
-- para explicar conceitos e perceber erros (migrations, relações Eloquent, Blade);
-- para rever o código;
-- para gerar código de partes do projecto (migrations, modelos, seeders, controllers,
-  views e CSS), que depois testei, li e adaptei ao tema, de acordo com o que o docente
-  autorizou por email.
