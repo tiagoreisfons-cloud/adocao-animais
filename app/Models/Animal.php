@@ -8,12 +8,15 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 #[Table('animais')]
-#[Fillable(['nome', 'especie', 'idade', 'descricao', 'adotado', 'abrigo_id'])]
+#[Fillable(['nome', 'especie', 'idade', 'data_entrada', 'descricao', 'adotado', 'abrigo_id'])]
 class Animal extends Model
 {
     protected function casts(): array
     {
-        return ['adotado' => 'boolean'];
+        return [
+            'adotado' => 'boolean',
+            'data_entrada' => 'date',
+        ];
     }
 
     public function abrigo(): BelongsTo
